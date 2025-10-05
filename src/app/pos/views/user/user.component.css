@@ -1,0 +1,211 @@
+.wrapper{
+  width: 82vw;
+  height: 94vh;
+  display: flex;
+  font-size: 12px;
+  animation: slide-in 0.7s ease;
+  display: flex;
+  justify-content: space-evenly;
+  background: #2c3e50;
+}
+.wrapper div{
+    margin-right: 20px;
+}
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-0%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+label{
+  font-size: 16px;
+  padding: 5px;
+  font-weight: bold;
+  color: white;
+}
+thead{
+  background: #9d9d9d;
+}
+.sales{
+  max-height: 96vh;
+  overflow-y: auto;
+}
+.input-group{
+
+  font-size: 12px;
+  padding-top: 5px;
+}
+.customer-table{
+  max-height: 82vh;
+  overflow-y: auto;
+  overflow-x:hidden;
+  font-size: 12px;
+}
+.table {
+  width: 100%;
+  margin-top: 5px;
+  border-collapse: collapse;
+
+}
+.thead{
+  font-weight: bold;
+}
+
+/* Style the table header (th) */
+.th {
+  background-color: #b6b6b6;
+  color: #fff;
+  padding: 4px;
+  text-align: left;
+}
+.tr{
+  color: #e0e0e0;
+}
+/* Style the table cells (td) */
+.td {
+  padding: 4px;
+
+}
+
+/* Apply alternate row background color for better readability */
+.tr:nth-child(even) {
+  background-color: #485062;
+}
+
+.fas{
+  text-align: center;
+  color: #f8f8f8;
+  width: 20px;
+  padding: 5px;
+  border-radius: 50px;
+}
+
+.btn-section{
+  display: flex;
+  width: 100%;
+  margin-top: 7px;
+  margin-bottom: 4px;
+  justify-content: end;
+}
+
+
+.input-group-text{
+  background: #555e72;
+  color: #f1f1f1;
+  border: 1px solid #6c6c7e;
+}
+
+input{
+  background: #555e72;
+  color: #f1f1f1;
+  border: 1px solid #6c6c7e;
+}
+.form-select{
+  background: #555e72;
+  color: #f1f1f1;
+  border: 1px solid #6c6c7e;
+}
+textarea{
+  background: #555e72;
+  color: #f1f1f1;
+  border: 1px solid #6c6c7e;
+}
+.order-details{
+  width: 60%;
+  height: 20vh;
+}
+.amount-details{
+  width: 40%;
+  height: 20vh;
+
+}
+.amount-table{
+  font-weight: bold;
+  color: white;
+  font-size: 25px;
+}
+.fa-recycle{
+  color: #1f1d2b;
+}
+.fa-add{
+  color: #1f1d2b;
+}
+
+.fa-search{
+  color: #1f1d2b;
+}
+
+.section-border{
+  border-radius: 4px;
+  border: 1px solid #646a79;
+  margin-top: 15px;
+  padding: 5px;
+  margin-bottom: 5px;
+}
+
+/* Change placeholder text color */
+input::placeholder {
+  color: #e7e7e7; /* Light gray color */
+  opacity: 1; /* Ensure full opacity for the placeholder */
+}
+textarea::placeholder{
+  color: #e7e7e7; /* Light gray color */
+  opacity: 1; /* Ensure full opacity for the placeholder */
+}
+
+/* Focus effect for placeholder */
+input:focus::placeholder {
+  color: #16a085; /* Greenish color when the input is focused */
+}
+
+
+.button-6 {
+  width: 4vw;
+  height: 5vh;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 10px;
+
+  background: #8476c5;
+  transition: background-color 0.3s ease;
+}
+.fas{
+  color: #ffffff;
+  transition: transform 0.3s ease, text-shadow 0.3s ease; /* Smooth animations */
+}
+.fas-change{
+  color: #ffffff;
+  transition: transform 0.3s ease, text-shadow 0.3s ease; /* Smooth animations */
+}
+
+/* Change the color of the icon to green */
+
+
+/* Optional: Hover effect to change the color when hovered */
+
+.fa-edit{
+  color: #2c3e50;
+  background: #8476c5;
+}
+.fa-trash{
+  color: #2c3e50;
+  background: #c57676;
+}
+.fas-change {
+  color: #2c3e50; /* Dark color for the icon */
+  transition: transform 0.3s ease, text-shadow 0.3s ease; /* Smooth animations */
+}
+.add-user-section{
+  width: 85%;
+}

@@ -1,0 +1,28 @@
+<app-navbar></app-navbar>
+<div class="wrapper">
+  <div class="menu">
+    <ul>
+      <li><a (click)="loadPage('/pos-dashboard/over-view')"><i class="fas fa-tachometer-alt" style="color: #ff6f61;"></i> Dashboard</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/sales')"><i class="fas fa-cart-plus" style="color: #6ec6ff;"></i>  Make Order</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/cashier')"><i class="fas fa-cash-register" style="color: #81c784;"></i>  Cashier</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/add-item')"><i class="fas fa-boxes" style="color: #ffd54f;"></i> Config Item</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/doctor-channel')"><i class="fas fa-user-md" style="color: #ba68c8;"></i> Doctor Channel</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/check-rooms')"><i class="fas fa-procedures" style="color: #4dd0e1;"></i> Check Rooms</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/available-docter')"><i class="fas fa-user-md" style="color: #ffb74d;"></i> Avaliable Docter</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/add-doctor')"><i class="fas fa-user-plus" style="color: #a1887f;"></i> Config Doctor</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/add-supplier')"><i class="fas fa-truck" style="color: #90a4ae;"></i> Config Supplier</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/config-user-role')"><i class="fas fa-user-tag" style="color: #f06292;"></i> Config User Role</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/config-user')"><i class="fas fa-users-cog" style="color: #aed581;"></i> Config User</a></li>
+      <li><a (click)="loadPage('/pos-dashboard/user-log')"><i class="fas fa-clipboard-list" style="color: #7986cb;"></i> User Logs</a></li>
+      <li><a ><i class="fas fa-sticky-note" style="color: #ff8a65;"></i> Make Note</a></li>
+      <li><a ><i class="fas fa-chart-bar" style="color: #e57373;"></i> Report</a></li>
+      <li><a ><i class="fas fa-sign-out-alt" style="color: #64b5f6;"></i> Log Out</a></li>
+
+    </ul>
+
+  </div>
+  <div class="main-panel">
+    <router-outlet>
+    </router-outlet>
+  </div>
+</div>

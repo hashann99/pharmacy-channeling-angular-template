@@ -1,0 +1,370 @@
+<div class="wrapper">
+  <div class="sales col-4">
+    <section class="section-border">
+      <label>Add Patient Details</label>
+
+      <!-- Patient Basic Information -->
+      <!-- Include FontAwesome in your HTML -->
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+      <!-- Form with FontAwesome Icons -->
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-id-card"></i></span>
+        <input type="text" class="form-control" placeholder="Auto-generated or manual" aria-label="Patient ID">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-user"></i></span>
+        <input type="text" class="form-control" placeholder="Enter full name" aria-label="Patient Name">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-venus-mars"></i></span>
+        <select class="form-select">
+          <option selected>Select Gender...</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-calendar-alt"></i></span>
+        <input type="date" class="form-control" aria-label="Date of Birth">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-hourglass-half"></i></span>
+        <input type="number" class="form-control" placeholder="Enter age" aria-label="Age">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-id-badge"></i></span>
+        <input type="text" class="form-control" placeholder="National ID or Passport Number" aria-label="NIC">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-phone"></i></span>
+        <input type="tel" class="form-control" placeholder="Enter phone number" aria-label="Phone Number">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+        <input type="email" class="form-control" placeholder="Enter email address" aria-label="Email Address">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <label class="input-group-text"><i class="fas fa-map-marker-alt"></i> District</label>
+        <select class="form-select">
+          <option selected>Choose...</option>
+          <option>Colombo</option>
+          <option>Gampaha</option>
+          <option>Kandy</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-home"></i></span>
+        <textarea class="form-control" placeholder="Enter address" aria-label="Address"></textarea>
+      </div>
+
+      <!-- Appointment Details -->
+      <label style="margin-top: 10px;"><i class="fas fa-calendar-check"></i> Appointment Details</label>
+
+      <div class="input-group input-group-sm">
+        <label class="input-group-text"><i class="fas fa-user-md"></i> Doctor</label>
+        <select class="form-select">
+          <option selected>Select Doctor...</option>
+          <option>Dr. John Smith</option>
+          <option>Dr. Jane Doe</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-stethoscope"></i></span>
+        <select class="form-select">
+          <option selected>Select Specialization...</option>
+          <option>Cardiology</option>
+          <option>Dermatology</option>
+          <option>General Physician</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-calendar-day"></i></span>
+        <input type="date" class="form-control" aria-label="Appointment Date">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-clock"></i></span>
+        <input type="time" class="form-control" aria-label="Appointment Time">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-money-bill"></i></span>
+        <input type="number" class="form-control" placeholder="Enter fee amount" aria-label="Consultation Fee">
+      </div>
+
+      <!-- Medical Details -->
+      <label style="margin-top: 10px;"><i class="fas fa-notes-medical"></i> Medical Details</label>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-file-medical"></i></span>
+        <textarea class="form-control" placeholder="Enter relevant medical history" aria-label="Medical History"></textarea>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-pills"></i></span>
+        <textarea class="form-control" placeholder="List current medications" aria-label="Current Medications"></textarea>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-allergies"></i></span>
+        <textarea class="form-control" placeholder="Specify any allergies" aria-label="Allergies"></textarea>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-user-injured"></i></span>
+        <textarea class="form-control" placeholder="Describe current symptoms" aria-label="Symptoms"></textarea>
+      </div>
+
+      <!-- Buttons -->
+      <div class="btn-section">
+        <button class="btn-clear"><i class="fas fa-recycle"></i> Clear</button>
+        <button class="btn-save"><i class="fas fa-save"></i> Save</button>
+      </div>
+    </section>
+
+  </div>
+  <div class="add-user-type doc-channel-section section-border" >
+    <label >Channel List Details</label>
+    <section class="search-area" style="display: flex;">
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Search By Channel No</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+      </div>
+      <div>
+        <!--        <button class=" btn-saveAndUpdate"><i class="fas fa-search"></i></button>-->
+      </div>
+
+    </section>
+
+    <section class="customer-table">
+
+      <table class="table">
+        <thead class="thead">
+        <td class="td">channel no</td>
+        <td class="td">patient name</td>
+        <td class="td">nic</td>
+        <td class="td">mobile</td>
+        <td class="td">doctor name</td>
+        <td class="td">date</td>
+        <td class="td">time</td>
+        <td class="td">amount</td>
+        <td class="td"></td>
+        <td class="td"></td>
+        </thead>
+
+        <tr class="tr">
+          <td class="td">001</td>
+          <td class="td">John Doe</td>
+          <td class="td">123456789V</td>
+          <td class="td">+11234567890</td>
+          <td class="td">Dr. Smith</td>
+          <td class="td">2025-01-25</td>
+          <td class="td">10:30 AM</td>
+          <td class="td">$50</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">002</td>
+          <td class="td">Alice Green</td>
+          <td class="td">234567890V</td>
+          <td class="td">+19876543210</td>
+          <td class="td">Dr. Williams</td>
+          <td class="td">2025-01-26</td>
+          <td class="td">11:00 AM</td>
+          <td class="td">$60</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">003</td>
+          <td class="td">Bob Martin</td>
+          <td class="td">345678901V</td>
+          <td class="td">+12345678901</td>
+          <td class="td">Dr. Lee</td>
+          <td class="td">2025-01-27</td>
+          <td class="td">1:30 PM</td>
+          <td class="td">$70</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">004</td>
+          <td class="td">Emily White</td>
+          <td class="td">456789012V</td>
+          <td class="td">+10987654321</td>
+          <td class="td">Dr. Thompson</td>
+          <td class="td">2025-01-28</td>
+          <td class="td">2:00 PM</td>
+          <td class="td">$80</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">005</td>
+          <td class="td">Sarah Black</td>
+          <td class="td">567890123V</td>
+          <td class="td">+9876543210</td>
+          <td class="td">Dr. Johnson</td>
+          <td class="td">2025-01-29</td>
+          <td class="td">3:15 PM</td>
+          <td class="td">$90</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">001</td>
+          <td class="td">John Doe</td>
+          <td class="td">123456789V</td>
+          <td class="td">+11234567890</td>
+          <td class="td">Dr. Smith</td>
+          <td class="td">2025-01-25</td>
+          <td class="td">10:30 AM</td>
+          <td class="td">$50</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">002</td>
+          <td class="td">Alice Green</td>
+          <td class="td">234567890V</td>
+          <td class="td">+19876543210</td>
+          <td class="td">Dr. Williams</td>
+          <td class="td">2025-01-26</td>
+          <td class="td">11:00 AM</td>
+          <td class="td">$60</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">003</td>
+          <td class="td">Bob Martin</td>
+          <td class="td">345678901V</td>
+          <td class="td">+12345678901</td>
+          <td class="td">Dr. Lee</td>
+          <td class="td">2025-01-27</td>
+          <td class="td">1:30 PM</td>
+          <td class="td">$70</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">004</td>
+          <td class="td">Emily White</td>
+          <td class="td">456789012V</td>
+          <td class="td">+10987654321</td>
+          <td class="td">Dr. Thompson</td>
+          <td class="td">2025-01-28</td>
+          <td class="td">2:00 PM</td>
+          <td class="td">$80</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">005</td>
+          <td class="td">Sarah Black</td>
+          <td class="td">567890123V</td>
+          <td class="td">+9876543210</td>
+          <td class="td">Dr. Johnson</td>
+          <td class="td">2025-01-29</td>
+          <td class="td">3:15 PM</td>
+          <td class="td">$90</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">001</td>
+          <td class="td">John Doe</td>
+          <td class="td">123456789V</td>
+          <td class="td">+11234567890</td>
+          <td class="td">Dr. Smith</td>
+          <td class="td">2025-01-25</td>
+          <td class="td">10:30 AM</td>
+          <td class="td">$50</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">002</td>
+          <td class="td">Alice Green</td>
+          <td class="td">234567890V</td>
+          <td class="td">+19876543210</td>
+          <td class="td">Dr. Williams</td>
+          <td class="td">2025-01-26</td>
+          <td class="td">11:00 AM</td>
+          <td class="td">$60</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">003</td>
+          <td class="td">Bob Martin</td>
+          <td class="td">345678901V</td>
+          <td class="td">+12345678901</td>
+          <td class="td">Dr. Lee</td>
+          <td class="td">2025-01-27</td>
+          <td class="td">1:30 PM</td>
+          <td class="td">$70</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">004</td>
+          <td class="td">Emily White</td>
+          <td class="td">456789012V</td>
+          <td class="td">+10987654321</td>
+          <td class="td">Dr. Thompson</td>
+          <td class="td">2025-01-28</td>
+          <td class="td">2:00 PM</td>
+          <td class="td">$80</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">005</td>
+          <td class="td">Sarah Black</td>
+          <td class="td">567890123V</td>
+          <td class="td">+9876543210</td>
+          <td class="td">Dr. Johnson</td>
+          <td class="td">2025-01-29</td>
+          <td class="td">3:15 PM</td>
+          <td class="td">$90</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+
+        <!-- Add more sample data entries here -->
+      </table>
+
+    </section>
+
+  </div>
+</div>

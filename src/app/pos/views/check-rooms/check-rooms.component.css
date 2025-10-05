@@ -1,0 +1,107 @@
+.wrapper{
+  width: 82vw;
+  height: 94vh;
+  font-size: 12px;
+  animation: slide-in 0.7s ease;
+  background: #2c3e50;
+}
+section{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.rooms{
+   width: 55vw;
+  height: 43vh;
+
+}
+.rooms .card{
+  width: 50px;
+  height: 50px;
+  margin: 10px;
+  border-radius: 50%;
+}
+.doc-details{
+  width: 27vw;
+  height: 43vh;
+
+}
+.filters{
+  width: 82vw;
+  height: 5vh;
+  background: #555e72;
+}
+.card {
+  width: 55px;
+  height: 55px;
+  margin: 3px;
+  border-radius: 4px;
+  font-size: 18px;
+  text-align: center;
+  justify-content: center;
+  background: #918e93;
+  font-weight: bold;
+  color: #eeeeee;
+  border: 2px solid #b1b0b7; /* Add border to the top */
+  /*border-left: 2px solid #b1b0b7; !* Add border to the left *!*/
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Add text shadow */
+  box-shadow: inset 5px 5px 5px 2px rgba(0,0,0,0.2);
+}
+.card:hover{
+  cursor: pointer;
+}
+img{
+  border: 5px solid #445a65;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+}
+.customer-list{
+  width: 55vw;
+  height: 43vh;
+  color: #eee;
+}
+.next-number{
+  width: 27vw;
+  height: 43vh;
+}
+.next-number .div{
+    width: 26vw;
+  height: 22vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 80px;
+  font-weight: bold;
+  margin-right: 1px;
+  color: #eee;
+}
+.customer-details{
+  width: 23vw;
+}
+.note{
+  width: 23vw;
+  color: #eee;
+  margin-top: 5px;
+}
+td{
+  padding-top: 5px;
+}
+tr:hover{
+  cursor: pointer;
+  background: #334659;
+  padding-top: 1px;
+}
+.fas{
+  background: #555e72;
+  border-radius: 50%;
+  color: #eee;
+}
+.in-time-out-time{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 20px;
+    font-size: 15px;
+    padding-left: 20px;
+    color: #eee;
+}

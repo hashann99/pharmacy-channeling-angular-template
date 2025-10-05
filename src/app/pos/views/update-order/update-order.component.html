@@ -1,0 +1,242 @@
+<div class="wrapper">
+  <div class="sales col-4">
+    <section >
+      <label >Make Order</label>
+
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Phone Number</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+      </div>
+
+
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Customer Name</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+      </div>
+
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Order Code</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+      </div>
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Address</span>
+        <textarea type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" ></textarea>
+      </div>
+
+      <div class="input-group input-group-sm ">
+        <label class="input-group-text" style="font-weight: normal">District</label>
+        <select class="form-select" >
+          <option selected>Choose...</option>
+
+        </select>
+
+        <span class="input-group-text">District Branch</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+
+      </div>
+
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Remarks</span>
+        <textarea type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" ></textarea>
+      </div>
+
+      <div class="input-group input-group-sm ">
+        <label class="input-group-text" style="font-weight: normal">Select Item</label>
+        <select class="form-select" >
+          <option selected>Choose...</option>
+
+        </select>
+      </div>
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Qty</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+      </div>
+
+
+      <div class="input-group input-group-sm" style="justify-content: end">
+        <button class=" btn-clear" ><i class="fas fa-recycle"></i>Clear</button>
+        <button class=" btn-saveAndUpdate"><i class="fas fa-add"></i>Add Item</button>
+      </div>
+      <div class="order-details-section">
+        <table>
+          <tr>
+            <td colspan="2">
+              <div class="input-group input-group-sm ">
+                <label class="input-group-text" style="font-weight: normal">Payment Type</label>
+                <select class="form-select" >
+                  <option selected>Choose...</option>
+                  <option > </option>
+                </select>
+              </div>
+            </td>
+
+          </tr>
+          <tr style="padding-left: 2px">
+            <td>
+              <div class="input-group input-group-sm ">
+                <span class="input-group-text">Paid Amount</span>
+                <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+              </div>
+            </td>
+            <td style="padding-left: 4px">
+              <div class="input-group input-group-sm ">
+                <span class="input-group-text">Weight(Kg:)</span>
+                <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="input-group input-group-sm ">
+                <span class="input-group-text">COD : </span>
+                <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+              </div>
+            </td>
+            <td style="padding-left: 4px">
+              <div class="input-group input-group-sm ">
+                <span class="input-group-text">Fee Ship ?</span>
+                <input type="checkbox" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+              </div>
+            </td>
+          </tr>
+          <tr style="text-align: right">
+
+            <td colspan="2">
+              <button class=" btn-clear" ><i class="fas fa-recycle"></i>Clear</button>
+              <button class=" btn-saveAndUpdate"><i class="fas fa-add"></i>Make Order</button></td>
+          </tr>
+        </table>
+      </div>
+    </section>
+  </div>
+  <div class="add-user-type col-7">
+    <label >Order Details</label>
+
+    <section style="display: flex">
+      <div class="order-details">
+        <table style="margin-top: 5px">
+          <thead class="thead">
+          <tr class="tr">
+            <td class="td">Item Code</td>
+            <td class="td">Item Name</td>
+            <td class="td">Price</td>
+            <td class="td">Qty</td>
+            <td class="td">Total Amount</td>
+            <td class="td"></td>
+            <td class="td"></td>
+            <td class="td"></td>
+          </tr>
+          </thead>
+          <tbody>
+          <tr class="tr">
+            <td class="td">12345</td>
+            <td class="td">$50.00</td>
+            <td class="td">$5.00</td>
+            <td class="td">$10.00</td>
+            <td class="td">$45.00</td>
+            <td class="td" style="text-align: center"><i class="fas fa-plus"></i></td>
+            <td class="td" style="text-align: center"><i class="fas fa-minus"></i></td>
+            <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+          </tr>
+          <tr class="tr">
+            <td class="td">54321</td>
+            <td class="td">$30.00</td>
+            <td class="td">$3.00</td>
+            <td class="td">$5.00</td>
+            <td class="td">$28.00</td>
+            <td class="td" style="text-align: center"><i class="fas fa-plus"></i></td>
+            <td class="td" style="text-align: center"><i class="fas fa-minus"></i></td>
+            <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+          </tr>
+
+
+          </tbody>
+        </table>
+      </div>
+
+      <div class="amount-details">
+        <table class="table amount-table">
+          <tr>
+            <td style="font-size: 16px">Sub Total : </td>
+            <td style="text-align: right">5000.00</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #9d9d9d">
+            <td style="font-size: 16px">Delivery Fee :</td>
+            <td style="text-align: right">500.00</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #9d9d9d">
+            <td style="font-size: 16px">Grand Total :</td>
+            <td style="text-align: right;font-size: 35px">5500.00</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="search-area" style="display: flex;padding-top: 10px">
+
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">Order Code | Customer Phone</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+      </div>
+
+      <div>
+        <button class=" btn-saveAndUpdate"><i class="fas fa-search"></i></button>
+      </div>
+
+    </section>
+
+    <section>
+
+      <table style="margin-top: 5px">
+        <thead class="thead">
+        <tr class="tr">
+          <td class="td">Order Code</td>
+          <td class="td">Customer Name</td>
+          <td class="td">Customer Address</td>
+          <td class="td">Order Date</td>
+          <td class="td">Order Time </td>
+          <td class="td">Total Qty</td>
+          <td class="td">Amount</td>
+          <td class="td">Delivery Fee</td>
+          <td class="td">Discount</td>
+          <td class="td">Total Amount</td>
+          <td class="td"></td>
+          <td class="td"></td>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="tr">
+          <td class="td">12345</td>
+          <td class="td">John Doe</td>
+          <td class="td">Galle</td>
+          <td class="td">2024-03-02</td>
+          <td class="td">10:00 AM</td>
+          <td class="td">3</td>
+          <td class="td">$50.00</td>
+          <td class="td">$5.00</td>
+          <td class="td">$10.00</td>
+          <td class="td">$45.00</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+        <tr class="tr">
+          <td class="td">54321</td>
+          <td class="td">Jane Smith</td>
+          <td class="td">Galle</td>
+          <td class="td">2024-03-02</td>
+          <td class="td">12:00 PM</td>
+          <td class="td">2</td>
+          <td class="td">$30.00</td>
+          <td class="td">$3.00</td>
+          <td class="td">$5.00</td>
+          <td class="td">$28.00</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+        </tbody>
+      </table>
+
+    </section>
+
+  </div>
+</div>

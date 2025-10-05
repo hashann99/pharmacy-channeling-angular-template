@@ -1,0 +1,364 @@
+<div class="wrapper">
+  <div class="sales col-4">
+    <section class="section-border">
+      <label>Add Medical Item</label>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-barcode"></i></span>
+        <input type="text" class="form-control" placeholder="Enter item code" aria-label="Item Code">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-tag"></i></span>
+        <input type="text" class="form-control" placeholder="Enter item name" aria-label="Item Name">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-copyright"></i></span>
+        <input type="text" class="form-control" placeholder="Enter brand name" aria-label="Brand Name">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <label class="input-group-text"><i class="fas fa-th-list"></i> Category</label>
+        <select class="form-select">
+          <option selected>Choose...</option>
+          <option>Tablet</option>
+          <option>Syrup</option>
+          <option>Injection</option>
+          <option>Equipment</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <label class="input-group-text"><i class="fas fa-layer-group"></i> Sub Category</label>
+        <select class="form-select">
+          <option selected>Choose...</option>
+          <option>Antibiotics</option>
+          <option>Pain Relievers</option>
+          <option>Vitamins</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-capsules"></i></span>
+        <input type="text" class="form-control" placeholder="e.g., 500mg, 10ml" aria-label="Dosage Form">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-hashtag"></i></span>
+        <input type="text" class="form-control" placeholder="Enter batch number" aria-label="Batch Number">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-calendar-alt"></i></span>
+        <input type="date" class="form-control" aria-label="Expiry Date">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-calendar-check"></i></span>
+        <input type="date" class="form-control" aria-label="Manufacturing Date">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-industry"></i></span>
+        <input type="text" class="form-control" placeholder="Enter manufacturer name" aria-label="Manufacturer">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <label class="input-group-text"><i class="fas fa-truck"></i> Supplier</label>
+        <select class="form-select">
+          <option selected>Choose...</option>
+          <option>ABC Pharma</option>
+          <option>XYZ Distributors</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-dollar-sign"></i></span>
+        <input type="number" class="form-control" placeholder="Enter purchase price" aria-label="Purchase Price">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-tag"></i></span>
+        <input type="number" class="form-control" placeholder="Enter selling price" aria-label="Selling Price">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-percentage"></i></span>
+        <input type="text" class="form-control" placeholder="Enter profit margin" aria-label="Profit Margin">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-box"></i></span>
+        <input type="number" class="form-control" placeholder="Enter stock quantity" aria-label="Stock Quantity">
+      </div>
+
+      <div class="input-group input-group-sm">
+        <label class="input-group-text"><i class="fas fa-ruler-combined"></i> Unit of Measure</label>
+        <select class="form-select">
+          <option selected>Choose...</option>
+          <option>Box</option>
+          <option>Strip</option>
+          <option>Piece</option>
+        </select>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-warehouse"></i></span>
+        <textarea class="form-control" placeholder="Enter storage instructions" aria-label="Storage Instructions"></textarea>
+      </div>
+
+      <div class="input-group input-group-sm">
+        <span class="input-group-text"><i class="fas fa-sticky-note"></i></span>
+        <textarea class="form-control" placeholder="Enter additional notes" aria-label="Remarks"></textarea>
+      </div>
+
+      <!-- Buttons -->
+      <div class="btn-section">
+        <button class="btn-clear"><i class="fas fa-recycle"></i> Clear</button>
+        <button class="btn-saveAndUpdate"><i class="fas fa-add"></i> Add Item</button>
+      </div>
+    </section>
+
+  </div>
+  <div class="add-user-type add-item-section section-border" >
+    <label>Medical Item Details</label>
+    <section class="search-area" style="display: flex; gap: 10px; align-items: center;">
+      <!-- User Name Filter -->
+      <div class="input-group input-group-sm">
+        <span class="input-group-text">Search By Item Name</span>
+        <input type="text" class="form-control" aria-label="User Name">
+      </div>
+
+
+
+      <!-- Registration Date Filter -->
+      <div class="input-group input-group-sm">
+        <span class="input-group-text">Reg. Date</span>
+        <input type="date" class="form-control" aria-label="Registration Date">
+      </div>
+
+      <!-- Search Button -->
+      <div>
+<!--        <button class="btn"><i class="fas fa-search"></i></button>-->
+      </div>
+    </section>
+
+
+    <section class="customer-table">
+
+      <table class="table">
+        <thead class="thead">
+        <td class="td">code</td>
+        <td class="td">item name</td>
+        <td class="td">brand name</td>
+        <td class="td">category</td>
+        <td class="td">purchase price</td>
+        <td class="td">selling price</td>
+        <td class="td">profit</td>
+        <td class="td">stock qty</td>
+        <td class="td"></td>
+        <td class="td"></td>
+
+        </thead>
+        <tr class="tr">
+          <td class="td">P001</td>
+          <td class="td">Wireless Headphones</td>
+          <td class="td">Sony</td>
+          <td class="td">Electronics</td>
+          <td class="td">$50.00</td>
+          <td class="td">$80.00</td>
+          <td class="td">$30.00</td>
+          <td class="td">150</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P002</td>
+          <td class="td">Cotton T-shirt</td>
+          <td class="td">Nike</td>
+          <td class="td">Clothing</td>
+          <td class="td">$12.00</td>
+          <td class="td">$25.00</td>
+          <td class="td">$13.00</td>
+          <td class="td">200</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P003</td>
+          <td class="td">Blender</td>
+          <td class="td">Oster</td>
+          <td class="td">Home Appliances</td>
+          <td class="td">$30.00</td>
+          <td class="td">$55.00</td>
+          <td class="td">$25.00</td>
+          <td class="td">80</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P004</td>
+          <td class="td">Yoga Mat</td>
+          <td class="td">Liforme</td>
+          <td class="td">Sports</td>
+          <td class="td">$18.00</td>
+          <td class="td">$35.00</td>
+          <td class="td">$17.00</td>
+          <td class="td">120</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P005</td>
+          <td class="td">Digital Camera</td>
+          <td class="td">Canon</td>
+          <td class="td">Electronics</td>
+          <td class="td">$300.00</td>
+          <td class="td">$500.00</td>
+          <td class="td">$200.00</td>
+          <td class="td">50</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P001</td>
+          <td class="td">Wireless Headphones</td>
+          <td class="td">Sony</td>
+          <td class="td">Electronics</td>
+          <td class="td">$50.00</td>
+          <td class="td">$80.00</td>
+          <td class="td">$30.00</td>
+          <td class="td">150</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P002</td>
+          <td class="td">Cotton T-shirt</td>
+          <td class="td">Nike</td>
+          <td class="td">Clothing</td>
+          <td class="td">$12.00</td>
+          <td class="td">$25.00</td>
+          <td class="td">$13.00</td>
+          <td class="td">200</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P003</td>
+          <td class="td">Blender</td>
+          <td class="td">Oster</td>
+          <td class="td">Home Appliances</td>
+          <td class="td">$30.00</td>
+          <td class="td">$55.00</td>
+          <td class="td">$25.00</td>
+          <td class="td">80</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P004</td>
+          <td class="td">Yoga Mat</td>
+          <td class="td">Liforme</td>
+          <td class="td">Sports</td>
+          <td class="td">$18.00</td>
+          <td class="td">$35.00</td>
+          <td class="td">$17.00</td>
+          <td class="td">120</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P005</td>
+          <td class="td">Digital Camera</td>
+          <td class="td">Canon</td>
+          <td class="td">Electronics</td>
+          <td class="td">$300.00</td>
+          <td class="td">$500.00</td>
+          <td class="td">$200.00</td>
+          <td class="td">50</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P001</td>
+          <td class="td">Wireless Headphones</td>
+          <td class="td">Sony</td>
+          <td class="td">Electronics</td>
+          <td class="td">$50.00</td>
+          <td class="td">$80.00</td>
+          <td class="td">$30.00</td>
+          <td class="td">150</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P002</td>
+          <td class="td">Cotton T-shirt</td>
+          <td class="td">Nike</td>
+          <td class="td">Clothing</td>
+          <td class="td">$12.00</td>
+          <td class="td">$25.00</td>
+          <td class="td">$13.00</td>
+          <td class="td">200</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P003</td>
+          <td class="td">Blender</td>
+          <td class="td">Oster</td>
+          <td class="td">Home Appliances</td>
+          <td class="td">$30.00</td>
+          <td class="td">$55.00</td>
+          <td class="td">$25.00</td>
+          <td class="td">80</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P004</td>
+          <td class="td">Yoga Mat</td>
+          <td class="td">Liforme</td>
+          <td class="td">Sports</td>
+          <td class="td">$18.00</td>
+          <td class="td">$35.00</td>
+          <td class="td">$17.00</td>
+          <td class="td">120</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">P005</td>
+          <td class="td">Digital Camera</td>
+          <td class="td">Canon</td>
+          <td class="td">Electronics</td>
+          <td class="td">$300.00</td>
+          <td class="td">$500.00</td>
+          <td class="td">$200.00</td>
+          <td class="td">50</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+      </table>
+
+    </section>
+
+  </div>
+</div>

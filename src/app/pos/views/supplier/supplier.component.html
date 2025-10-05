@@ -1,0 +1,361 @@
+<div class="wrapper">
+  <div class="sales col-4">
+    <section class="section-border">
+      <label>Add Supplier</label>
+
+      <!-- Supplier Code -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-id-badge"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Supplier Code" aria-label="Supplier Code">
+      </div>
+
+      <!-- Supplier Name -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-user"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Supplier Name" aria-label="Supplier Name">
+      </div>
+
+      <!-- Contact Person -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-user-tag"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Contact Person" aria-label="Contact Person">
+      </div>
+
+      <!-- Address -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-map-marker-alt"></i>
+    </span>
+        <textarea class="form-control" placeholder="Address" aria-label="Address"></textarea>
+      </div>
+
+      <!-- City -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-city"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="City" aria-label="City">
+      </div>
+
+      <!-- Postal Code -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-mail-bulk"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Postal Code" aria-label="Postal Code">
+      </div>
+
+      <!-- Contact Numbers -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-phone"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Primary Contact" aria-label="Primary Contact">
+      </div>
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-phone-alt"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Alternate Contact" aria-label="Alternate Contact">
+      </div>
+
+      <!-- Email -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-envelope"></i>
+    </span>
+        <input type="email" class="form-control" placeholder="Email Address" aria-label="Email Address">
+      </div>
+
+      <!-- Website -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-globe"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Website" aria-label="Website">
+      </div>
+
+      <!-- Tax Identification Number -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-file-invoice"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Tax Identification Number (TIN)" aria-label="Tax Identification Number">
+      </div>
+
+      <!-- Supplier Category -->
+      <div class="input-group input-group-sm">
+        <label class="input-group-text">
+          <i class="fas fa-tags"></i>
+        </label>
+        <select class="form-select">
+          <option selected>Choose Category...</option>
+          <option>Wholesale</option>
+          <option>Retail</option>
+          <option>Manufacturer</option>
+          <option>Distributor</option>
+        </select>
+      </div>
+
+      <!-- Bank Details -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-university"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Bank Name" aria-label="Bank Name">
+      </div>
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-money-check-alt"></i>
+    </span>
+        <input type="text" class="form-control" placeholder="Account Number" aria-label="Account Number">
+      </div>
+
+      <!-- Remarks -->
+      <div class="input-group input-group-sm">
+    <span class="input-group-text">
+      <i class="fas fa-sticky-note"></i>
+    </span>
+        <textarea class="form-control" placeholder="Remarks" aria-label="Remarks"></textarea>
+      </div>
+
+      <!-- Buttons -->
+      <div class="btn-section">
+        <button class="btn-clear button-6">
+          <i class="fas fa-recycle"></i>
+        </button>
+        <button class="btn-save button-6">
+          <i class="fas fa-save"></i>
+        </button>
+        <button class="btn-share button-6">
+          <i class="fas fa-share"></i>
+        </button>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="add-user-type add-supplier-section section-border" >
+    <label >Supplier Details</label>
+    <section class="search-area" style="display: flex;">
+      <div class="input-group input-group-sm ">
+        <span class="input-group-text">User Name</span>
+        <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" >
+      </div>
+      <div>
+        <!--        <button class=" btn-saveAndUpdate"><i class="fas fa-search"></i></button>-->
+      </div>
+
+    </section>
+
+    <section class="customer-table">
+
+      <table class="table">
+        <thead class="thead">
+        <td class="td"> Code</td>
+        <td class="td">User Name</td>
+        <td class="td">Mobile</td>
+        <td class="td">Address</td>
+        <td class="td">User Type</td>
+        <td class="td">Is Active ? </td>
+        <td class="td">Remark</td>
+        <td class="td"></td>
+        <td class="td"></td>
+
+        </thead>
+        <tr class="tr">
+          <td class="td">C001</td>
+          <td class="td">John Doe</td>
+          <td class="td">123-456-7890</td>
+          <td class="td">123 Main St, Anytown</td>
+          <td class="td">Regular</td>
+          <td class="td">Active</td>
+          <td class="td">-</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C002</td>
+          <td class="td">Jane Smith</td>
+          <td class="td">987-654-3210</td>
+          <td class="td">456 Elm St, Othertown</td>
+          <td class="td">Premium</td>
+          <td class="td">Inactive</td>
+          <td class="td">VIP customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C003</td>
+          <td class="td">Alice Johnson</td>
+          <td class="td">555-123-4567</td>
+          <td class="td">789 Oak St, Anothertown</td>
+          <td class="td">Regular</td>
+          <td class="td">Active</td>
+          <td class="td">-</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+        <tr class="tr">
+          <td class="td">C004</td>
+          <td class="td">Mike Brown</td>
+          <td class="td">111-222-3333</td>
+          <td class="td">321 Pine St, Somewhere</td>
+          <td class="td">Premium</td>
+          <td class="td">Active</td>
+          <td class="td">-</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+
+
+        <tr class="tr">
+          <td class="td">C005</td>
+          <td class="td">Emily Wilson</td>
+          <td class="td">444-555-6666</td>
+          <td class="td">567 Maple St, Nowhere</td>
+          <td class="td">Regular</td>
+          <td class="td">Inactive</td>
+          <td class="td">New customer</td>
+          <td class="td" style="text-align: center"><i class="fas fa-edit"></i></td>
+          <td class="td" style="text-align: center"><i class="fas fa-trash"></i></td>
+        </tr>
+
+
+        <!-- Add more sample data entries here -->
+      </table>
+
+    </section>
+
+  </div>
+</div>

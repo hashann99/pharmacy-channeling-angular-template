@@ -1,0 +1,185 @@
+.wrapper{
+  display: flex;
+}
+.menu{
+  width: 18vw;
+  height: 94vh;
+  background: #1f1d2b;
+  font-size: 16px;
+  color: #fff;
+  line-height: 20px;
+}
+.main-panel{
+  width: 82vw;
+  height: 94vh;
+  background: #f5f5f5;
+}
+
+.menu ul {
+  list-style-type: none;
+  margin: 0;
+}
+
+
+
+.menu li a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+}
+
+.menu ul li a:hover {
+  color: #efefef;
+}
+
+.menu li a {
+  cursor: pointer;
+  padding-left: 10px;
+}
+
+.menu li a i {
+  margin-right: 5px;
+}
+
+
+/*.sub-menu {
+
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.show {
+  display: block;
+  max-height: 1000px; !* Adjust the value based on your content height *!
+  opacity: 1;
+}*/
+
+.sub-menu {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.10s ease, opacity 0.10s ease;
+}
+
+.show {
+  display: block;
+  max-height: 1000px; /* Adjust the value based on your content height */
+  opacity: 1;
+  transition: max-height 0.10s ease, opacity 0.10s ease;
+}
+
+/*.scroll-down {*/
+/*  transform: translateY(-100%);*/
+/*  transition: transform 0.3s ease;*/
+/*}*/
+
+/*.scroll-up {*/
+/*  transform: translateY(0);*/
+/*  transition: transform 0.3s ease;*/
+/*}*/
+.dark-mode {
+  background-color: #3f3f3f; /* Dark background color */
+  color: #fff; /* Light text color */
+}
+
+/* Style for the <ul> element */
+ul {
+
+  list-style: none; /* Remove default list bullets */
+  padding: 0; /* Remove default padding */
+}
+
+/* Style for the <li> elements */
+ul li {
+  padding-left: 20px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  /* Add some space between list items */
+  transition: background-color 0.3s; /* Smooth transition for background color */
+}
+
+/* Style for the <a> elements inside <li> */
+ul li a {
+  text-decoration: none; /* Remove underline from links */
+  color: #333; /* Set link color */
+  display: block; /* Make the entire list item clickable */
+  padding: 5px; /* Add padding for better clickability */
+}
+
+/* Hover effect for <li> elements */
+ul li:hover {
+  background: rgba(72, 100, 128, 0.85);
+}
+
+/* Icon style */
+ul li i {
+  margin-right: 10px; /* Add space between icon and text */
+}
+
+.menu {
+  background-color: #253748;
+  color: #ecf0f1;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu ul li {
+  margin: 0;
+  padding: 0;
+}
+
+.menu ul li a {
+  display: flex;
+  align-items: center;
+  padding: 9px 20px;
+  color: #ecf0f1;
+  text-decoration: none;
+  font-size: 16px;
+  position: relative; /* Added for pseudo-element positioning */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu ul li a i {
+  margin-right: 10px;
+  font-size: 18px;
+  transition: transform 0.3s ease; /* Keep for icon rotation */
+}
+
+/* Hover state for the icon rotation */
+.menu ul li a:hover i {
+  transform: rotate(360deg);
+}
+
+/* Left-to-right underline effect */
+.menu ul li a::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #8476c5;
+  transition: width 0.3s ease;
+}
+
+.menu ul li a:hover::before {
+  width: 100%;
+}
+
+/* Active state */
+.menu ul li a.active {
+  background-color: #8476c5;
+  color: #8476c5;
+}
+
+.menu ul li a.active::before {
+  width: 100%;
+}
